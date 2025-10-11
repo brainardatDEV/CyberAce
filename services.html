@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberAce Consulting | Our Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .services-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1352&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #f97316;
+            transition: width .3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .tab-button.active {
+            background-color: #f97316;
+            color: white;
+        }
+
+        #imm{
+            height: 75px;
+            
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                        <a href="index.html"> <img id="imm" src="new logo.jpg" alt=""></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">About Us</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Services</a>
+                    <a href="industries.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Industries</a>
+                    <a href="clients.html" class="nav-link text-orange-500 font-medium">Our Clients</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="services-hero text-white py-32 px-4">
+        <div class="container mx-auto text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Our Services</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Comprehensive ICT solutions and business consultancy services</p>
+        </div>
+    </section>
+
+    <!-- Services Tabs -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center mb-12 gap-2" data-aos="fade-up">
+                <button class="tab-button bg-orange-500 text-white font-medium py-2 px-6 rounded-full transition duration-300 active" data-tab="ict">ICT Solutions</button>
+                <button class="tab-button bg-gray-200 hover:bg-gray-300 text-gray-700 font-medium py-2 px-6 rounded-full transition duration-300" data-tab="consulting">Consulting Services</button>
+            </div>
+
+            <!-- ICT Solutions Tab -->
+            <div id="ict" class="tab-content active">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="globe" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Network Design</h3>
+                        <p class="text-gray-600 mb-4">Design, deploy, and maintain reliable and secure networks (LAN/WAN/VPN, cloud networks, hybrid setups).</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Custom network architecture</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Security-focused design</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Performance optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="code" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Software Development</h3>
+                        <p class="text-gray-600 mb-4">Custom enterprise software, web and mobile app development, and API integration.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Custom application development</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Mobile apps (iOS & Android)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>System integration</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="hard-drive" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Hardware Solutions</h3>
+                        <p class="text-gray-600 mb-4">Design, manufacturing, and support of computing hardware solutions and embedded systems.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Custom hardware design</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>System assembly</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Maintenance & support</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="server" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">System Integration</h3>
+                        <p class="text-gray-600 mb-4">End-to-end systems integration tailored to client environments.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Legacy system integration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Cloud integration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>API development</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="wifi" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">ISP Services</h3>
+                        <p class="text-gray-600 mb-4">Setup and management of secure, fast, and scalable internet solutions.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Broadband solutions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Enterprise connectivity</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Network security</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="monitor" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">IT Business Services</h3>
+                        <p class="text-gray-600 mb-4">Sales, installation, maintenance, and optimization of IT equipment and digital systems.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>IT equipment procurement</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>System maintenance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Performance optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consulting Services Tab -->
+            <div id="consulting" class="tab-content">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="refresh-cw" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Process Development</h3>
+                        <p class="text-gray-600 mb-4">Streamlining internal processes for increased operational efficiency using digital tools.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Process mapping</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Workflow automation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Efficiency optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="shield" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Cybersecurity</h3>
+                        <p class="text-gray-600 mb-4">Security assessments, vulnerability testing, and implementation of risk mitigation strategies.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Security audits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Risk assessment</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Compliance consulting</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="bar-chart-2" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Business Analysis</h3>
+                        <p class="text-gray-600 mb-4">Data-driven insights, BI dashboards, reporting automation, and analytics consulting.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Data visualization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Predictive analytics</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>KPI development</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="file-text" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Proposal Writing</h3>
+                        <p class="text-gray-600 mb-4">End-to-end preparation of bankable feasibility reports, business plans, and funding proposals.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Business plans</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Grant applications</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Investor presentations</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="clipboard" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Feasibility Studies</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive market research and viability analysis for new ventures and expansions.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Market analysis</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Financial projections</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Risk assessment</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg service-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                            <i data-feather="globe" class="text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Digital Transformation</h3>
+                        <p class="text-gray-600 mb-4">Strategic guidance for adopting digital technologies to improve business performance.</p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Technology roadmaps</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Change management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-orange-500 mr-2 mt-1 w-4 h-4"></i>
+                                <span>Implementation support</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-orange-500 text-white">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Need a Custom Solution?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Our team can tailor services to meet your specific business requirements.</p>
+            <a href="contact.html" class="inline-block bg-white hover:bg-gray-100 text-orange-500 font-bold py-3 px-8 rounded-full transition duration-300">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CyberAce</h3>
+                    <p class="text-gray-400">Empowering the digital economy through innovation, security, and smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">ICT Solutions</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Consulting</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Business Analysis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <address class="text-gray-400 not-italic">
+                        5, Lumen Court Estate<br>
+                        RI Uzoma Street, Wuye<br>
+                        FCT Abuja<br>
+                        <br>
+                        Email: info@cyberaceconsulting.net<br>
+                        Phone: (234) 9054521333
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 CyberAce Consulting Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+
+        // Tab functionality
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons and content
+                document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                button.classList.add('active');
+                const tabId = button.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

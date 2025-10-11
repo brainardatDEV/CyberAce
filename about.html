@@ -3,903 +3,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About CyberAce Consulting | ICT Solutions & Business Consultancy</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <title>CyberAce Consulting | About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
     <style>
-        :root {
-            --primary: #ff6b35;  /* Vibrant orange */
-            --primary-dark: #e05a2b;
-            --primary-light: #ff8c5a;
-            --secondary: #004e89; /* Complementary blue */
-            --secondary-light: #0066a7;
-            --accent: #ffbe0b;    /* Yellow accent */
-            --accent-dark: #e6ab00;
-            --light: #f8f9fa;
-            --dark: #212529;
-            --darker: #1a1e21;
-            --text: #333333;
-            --text-light: #6c757d;
+        .about-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
         }
-        
-        body {
-            font-family: 'Poppins', system-ui, -apple-system, sans-serif;
-            color: var(--text);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-        
-        /* Header & Navigation */
-        .navbar {
-            background-color: rgba(255, 255, 255, 0.95);
-            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
-            padding: 20px 0;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-        }
-        
-        .navbar.scrolled {
-            padding: 12px 0 !important;
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
-        }
-        
-        .navbar-brand {
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: var(--primary) !important;
-            letter-spacing: -0.5px;
-        }
-        
-        .navbar-brand span {
-            color: var(--secondary);
-        }
-        
-        .nav-link {
-            color: var(--dark) !important;
-            font-weight: 500;
-            margin: 0 12px;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            font-size: 0.95rem;
-        }
-        
-        .nav-link:hover, .nav-link.active {
-            color: var(--primary) !important;
-        }
-        
         .nav-link::after {
             content: '';
-            position: absolute;
-            bottom: -8px;
-            left: 0;
+            display: block;
             width: 0;
             height: 2px;
-            background: var(--primary);
-            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: #f97316;
+            transition: width .3s;
         }
-        
-        .nav-link:hover::after, .nav-link.active::after {
+        .nav-link:hover::after {
             width: 100%;
         }
-        
-        /* Page Header */
-        .page-header {
-            background: linear-gradient(135deg, rgba(255,107,53,0.95) 0%, rgba(228,96,47,0.95) 100%);
-            padding: 150px 0 100px;
-            color: white;
-            position: relative;
-            overflow: hidden;
-            text-align: center;
+        body {
+            font-family: 'Poppins', sans-serif;
         }
-        
-        .page-header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                radial-gradient(circle at 20% 30%, rgba(255,190,11,0.15) 0%, transparent 20%),
-                radial-gradient(circle at 80% 70%, rgba(0,78,137,0.15) 0%, transparent 25%);
-        }
-        
-        .page-header h1 {
-            font-size: 3rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-            position: relative;
-        }
-        
-        .page-header p {
-            font-size: 1.2rem;
-            max-width: 700px;
-            margin: 0 auto;
-            opacity: 0.9;
-            font-weight: 300;
-        }
-        
-        /* About Content */
-        .about-content {
-            padding: 100px 0;
-            position: relative;
-        }
-        
-        .about-content::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(255,107,53,0.03) 0%, transparent 15%),
-                radial-gradient(circle at 90% 80%, rgba(0,78,137,0.03) 0%, transparent 15%);
-        }
-        
-        .section-title {
-            margin-bottom: 50px;
-            position: relative;
-        }
-        
-        .section-title h2 {
-            font-weight: 700;
-            color: var(--dark);
-            font-size: 2.3rem;
-            margin-bottom: 20px;
-            position: relative;
-            display: inline-block;
-        }
-        
-        .section-title h2::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 0;
-            width: 60px;
-            height: 4px;
-            background: var(--primary);
-            border-radius: 2px;
-        }
-        
-        .about-img {
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            border: 5px solid white;
-        }
-        
-        .about-img:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
-        }
-        
-        /* Mission & Vision */
-        .mission-vision {
-            background-color: var(--light);
-            padding: 100px 0;
-            position: relative;
-        }
-        
-        .mv-card {
-            background: white;
-            border-radius: 15px;
-            padding: 40px;
-            height: 100%;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(0, 0, 0, 0.03);
-        }
-        
-        .mv-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 5px;
-            height: 0;
-            background: var(--primary);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            z-index: 1;
-        }
-        
-        .mv-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
-        }
-        
-        .mv-card:hover::before {
-            height: 100%;
-        }
-        
-        .mv-icon {
-            width: 70px;
-            height: 70px;
-            background: rgba(255, 107, 53, 0.1);
-            border-radius: 15px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 25px;
-            color: var(--primary);
-            font-size: 30px;
-            transition: all 0.4s ease;
-        }
-        
-        .mv-card:hover .mv-icon {
-            background: var(--primary);
-            color: white;
-        }
-        
-        /* Team Section */
-        .team {
-            padding: 100px 0;
-        }
-        
-        .team-member {
-            margin-bottom: 30px;
-            text-align: center;
-        }
-        
-        .team-img {
-            width: 180px;
-            height: 180px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 5px solid white;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            margin: 0 auto 20px;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        
-        .team-member:hover .team-img {
-            transform: scale(1.05);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-        }
-        
-        .team-social {
-            margin-top: 15px;
-        }
-        
-        .team-social a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 36px;
-            height: 36px;
-            background: rgba(255, 107, 53, 0.1);
-            border-radius: 50%;
-            color: var(--primary);
-            margin: 0 5px;
-            transition: all 0.3s ease;
-        }
-        
-        .team-social a:hover {
-            background: var(--primary);
-            color: white;
-            transform: translateY(-3px);
-        }
-        
-        /* Values Section */
-        .values {
-            background-color: var(--light);
-            padding: 100px 0;
-        }
-        
-        .value-card {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 30px;
-            height: 100%;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            text-align: center;
-            border: 1px solid rgba(0, 0, 0, 0.03);
-        }
-        
         .value-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
         }
-        
-        .value-icon {
-            width: 70px;
-            height: 70px;
-            background: rgba(255, 107, 53, 0.1);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 25px;
-            color: var(--primary);
-            font-size: 30px;
-            transition: all 0.4s ease;
-        }
-        
-        .value-card:hover .value-icon {
-            background: var(--primary);
-            color: white;
-            transform: rotateY(180deg);
-        }
-        
-        /* CTA Section */
-        .cta {
-            background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-light) 100%);
-            padding: 100px 0;
-            color: white;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .cta::before {
-            content: '';
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 200px;
-            height: 200px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 50%;
-        }
-        
-        .cta::after {
-            content: '';
-            position: absolute;
-            bottom: -80px;
-            left: -80px;
-            width: 300px;
-            height: 300px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 50%;
-        }
-        
-        .cta h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 30px;
-            position: relative;
-        }
-        
-        .cta p {
-            font-size: 1.2rem;
-            max-width: 700px;
-            margin: 0 auto 40px;
-            opacity: 0.9;
-            font-weight: 300;
-            position: relative;
-        }
-        
-        .btn {
-            font-weight: 600;
-            padding: 14px 32px;
-            border-radius: 50px;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            letter-spacing: 0.5px;
-        }
-        
-        .btn-primary {
-            background-color: var(--primary);
-            border: none;
-            color: white;
-            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
-        }
-        
-        .btn-primary:hover {
-            background-color: var(--primary-dark);
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
-        }
-        
-        .btn-outline-light {
-            border: 2px solid white;
-            color: white;
-            background: transparent;
-            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
-        }
-        
-        .btn-outline-light:hover {
-            background: white;
-            color: var(--primary);
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
-        }
-        
-        /* Footer */
-        footer {
-            background: var(--darker);
-            color: rgba(255, 255, 255, 0.7);
-            padding: 100px 0 0;
-            position: relative;
-        }
-        
-        footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                radial-gradient(circle at 20% 30%, rgba(255,107,53,0.05) 0%, transparent 20%),
-                radial-gradient(circle at 80% 70%, rgba(0,78,137,0.05) 0%, transparent 20%);
-        }
-        
-        .footer-content {
-            position: relative;
-            z-index: 1;
-        }
-        
-        .footer-title {
-            color: white;
-            font-weight: 600;
-            margin-bottom: 25px;
-            font-size: 1.3rem;
-            position: relative;
-        }
-        
-        .footer-title::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 0;
-            width: 40px;
-            height: 3px;
-            background: var(--primary);
-        }
-        
-        .footer-links a {
-            display: block;
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 12px;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            position: relative;
-            padding-left: 0;
-        }
-        
-        .footer-links a::before {
-            content: '→';
-            position: absolute;
-            left: -15px;
-            opacity: 0;
-            color: var(--primary);
-            transition: all 0.3s ease;
-        }
-        
-        .footer-links a:hover {
-            color: var(--primary);
-            padding-left: 15px;
-        }
-        
-        .footer-links a:hover::before {
-            opacity: 1;
-            left: 0;
-        }
-        
-        .social-links a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 42px;
-            height: 42px;
-            background: rgba(255, 255, 255, 0.08);
-            border-radius: 50%;
-            color: white;
-            margin-right: 12px;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        
-        .social-links a:hover {
-            background: var(--primary);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
-        }
-        
-        .copyright {
-            padding: 30px 0;
-            background: rgba(0, 0, 0, 0.3);
-            margin-top: 80px;
-            text-align: center;
-            position: relative;
-        }
-        
-        /* Animations */
-        .animate-on-scroll {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        
-        .animate-on-scroll.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        
-        /* Responsive */
-        @media (max-width: 992px) {
-            .page-header h1 {
-                font-size: 2.5rem;
-            }
-            
-            .about-content, .mission-vision, .team, .values, .cta {
-                padding: 80px 0;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            .page-header {
-                padding: 130px 0 80px;
-            }
-            
-            .page-header h1 {
-                font-size: 2.2rem;
-            }
-            
-            .section-title h2 {
-                font-size: 2rem;
-            }
-            
-            .cta h2 {
-                font-size: 2rem;
-            }
-        }
-        
-        @media (max-width: 576px) {
-            .page-header {
-                padding: 120px 0 70px;
-            }
-            
-            .page-header h1 {
-                font-size: 2rem;
-            }
-            
-            .btn {
-                display: block;
-                width: 100%;
-                margin-bottom: 15px;
-            }
-            
-            .btn + .btn {
-                margin-left: 0;
-            }
+        #imm{
+            height: 75px;
         }
     </style>
 </head>
-<body>
-    <!-- Header & Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">
-                <i class="fas fa-shield-alt me-2"></i>Cyber<span>Ace</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="about.html">About Us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="industries.html">Industries</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                </ul>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="index.html"> <img id="imm" src="new logo.jpg" alt=""></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">About Us</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Services</a>
+                    <a href="industries.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Industries</a>
+           `         <a href="clients.html" class="nav-link text-orange-500 font-medium">Our Clients</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1 class="animate__animated animate__fadeInDown">About CyberAce Consulting</h1>
-            <p class="animate__animated animate__fadeIn animate__delay-1s">Learn about our mission, vision, and the team behind our innovative ICT solutions and consulting services.</p>
+    <!-- Hero Section -->
+    <section class="about-hero text-white py-32 px-4">
+        <div class="container mx-auto text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">About CyberAce</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Our vision, mission, and core values that drive our success</p>
         </div>
     </section>
 
-    <!-- About Content -->
-    <section class="about-content">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 mb-5 mb-lg-0 animate-on-scroll">
-                    <div class="section-title">
-                        <h2>Our Story</h2>
-                    </div>
-                    <p>CyberAce Consulting Limited was founded in 2020 with a vision to transform the African digital landscape through innovative technology solutions and strategic business consultancy.</p>
-                    <p>What began as a small team of passionate IT professionals has grown into a trusted partner for businesses across multiple industries, helping them navigate the complexities of digital transformation.</p>
-                    <p>Our journey has been marked by continuous learning, adaptation to emerging technologies, and an unwavering commitment to delivering exceptional value to our clients.</p>
-                    <p>Today, we're proud to be a Nigerian-based ICT solutions and consulting company incorporated under the Companies and Allied Matters Act, serving clients across Africa and beyond.</p>
-                </div>
-                <div class="col-lg-6 animate-on-scroll">
-                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="CyberAce Team" class="img-fluid about-img">
-                </div>
+    <!-- Company Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Company Overview</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <p class="text-gray-600 mb-8 text-lg">
+                    CyberAce Consulting Limited is a Nigerian-based ICT solutions and consulting company incorporated under the Companies and Allied Matters Act 2020. We specialize in providing robust and cost-effective ICT services and business advisory solutions that enable our clients to compete globally.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Mission & Vision -->
-    <section class="mission-vision">
-        <div class="container">
-            <div class="section-title text-center mb-5">
-                <h2>Our Mission & Vision</h2>
-                <p class="mx-auto">The driving force behind everything we do</p>
-            </div>
-            
-            <div class="row">
-                <div class="col-md-6 mb-4 animate-on-scroll">
-                    <div class="mv-card">
-                        <div class="mv-icon">
-                            <i class="fas fa-eye"></i>
-                        </div>
-                        <h3>Our Vision</h3>
-                        <p>To be Africa's most reliable partner in ICT innovation, digital transformation, and enterprise solutions, recognized for our technical excellence and business acumen.</p>
+    <!-- Vision & Mission -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-8 rounded-lg shadow-md" data-aos="fade-right">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-feather="eye" class="text-orange-500 w-8 h-8"></i>
                     </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Our Vision</h3>
+                    <p class="text-gray-600 text-center">
+                        To be Africa's most reliable partner in ICT innovation, digital transformation, and enterprise solutions.
+                    </p>
                 </div>
-                
-                <div class="col-md-6 mb-4 animate-on-scroll">
-                    <div class="mv-card">
-                        <div class="mv-icon">
-                            <i class="fas fa-bullseye"></i>
-                        </div>
-                        <h3>Our Mission</h3>
-                        <p>To deliver value-driven ICT services and business intelligence that power efficiency, security, and growth for our clients, helping them compete effectively in the global digital economy.</p>
+                <div class="bg-white p-8 rounded-lg shadow-md" data-aos="fade-left">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-feather="target" class="text-orange-500 w-8 h-8"></i>
                     </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Our Mission</h3>
+                    <p class="text-gray-600 text-center">
+                        To deliver value-driven ICT services and business intelligence that power efficiency, security, and growth.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team">
-        <div class="container">
-            <div class="section-title text-center mb-5">
-                <h2>Meet Our Leadership</h2>
-                <p class="mx-auto">The experienced professionals guiding our company</p>
+    <!-- Core Values -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Core Values</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
             </div>
-            
-            <div class="row">
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="team-member">
-                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="CEO" class="team-img">
-                        <h3>Amara Okeke</h3>
-                        <p class="text-primary fw-bold">Founder & CEO</p>
-                        <p>20+ years in ICT solutions and business transformation</p>
-                        <div class="team-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fas fa-envelope"></i></a>
-                        </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="bg-orange-50 p-6 rounded-lg value-card transition duration-300" data-aos="zoom-in">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="zap" class="text-orange-500"></i>
                     </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-center">Innovation</h3>
+                    <p class="text-gray-600 text-center">We embrace creativity and forward-thinking solutions.</p>
                 </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="team-member">
-                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="CTO" class="team-img">
-                        <h3>Obinna Adebayo</h3>
-                        <p class="text-primary fw-bold">Chief Technology Officer</p>
-                        <p>Cybersecurity expert and systems architect</p>
-                        <div class="team-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fas fa-envelope"></i></a>
-                        </div>
+                <div class="bg-orange-50 p-6 rounded-lg value-card transition duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="shield" class="text-orange-500"></i>
                     </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-center">Integrity</h3>
+                    <p class="text-gray-600 text-center">We uphold the highest ethical standards in all we do.</p>
                 </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="team-member">
-                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="COO" class="team-img">
-                        <h3>Chioma Eze</h3>
-                        <p class="text-primary fw-bold">Chief Operations Officer</p>
-                        <p>Business process optimization specialist</p>
-                        <div class="team-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fas fa-envelope"></i></a>
-                        </div>
+                <div class="bg-orange-50 p-6 rounded-lg value-card transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="award" class="text-orange-500"></i>
                     </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-center">Excellence</h3>
+                    <p class="text-gray-600 text-center">We strive for quality in every service we deliver.</p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Values Section -->
-    <section class="values">
-        <div class="container">
-            <div class="section-title text-center mb-5">
-                <h2>Our Core Values</h2>
-                <p class="mx-auto">The principles that guide our work and relationships</p>
-            </div>
-            
-            <div class="row">
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-lightbulb"></i>
-                        </div>
-                        <h3>Innovation</h3>
-                        <p>We pioneer cutting-edge solutions for tomorrow's challenges, constantly pushing boundaries in technology and business strategy.</p>
+                <div class="bg-orange-50 p-6 rounded-lg value-card transition duration-300" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="users" class="text-orange-500"></i>
                     </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-center">Customer-centricity</h3>
+                    <p class="text-gray-600 text-center">We put our clients at the heart of everything we do.</p>
                 </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-handshake"></i>
-                        </div>
-                        <h3>Integrity</h3>
-                        <p>We uphold the highest ethical standards in all engagements, building trust through transparency and honesty.</p>
+                <div class="bg-orange-50 p-6 rounded-lg value-card transition duration-300" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="lock" class="text-orange-500"></i>
                     </div>
-                </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <h3>Excellence</h3>
-                        <p>We commit to superior quality in every deliverable, never settling for "good enough" in our solutions or service.</p>
-                    </div>
-                </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3>Customer-centricity</h3>
-                        <p>We put client success at the heart of everything we do, tailoring solutions to their unique needs and challenges.</p>
-                    </div>
-                </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-shield-alt"></i>
-                        </div>
-                        <h3>Security</h3>
-                        <p>We ensure robust protection for all digital assets, making security a fundamental consideration in every project.</p>
-                    </div>
-                </div>
-                
-                <div class="col-md-4 animate-on-scroll">
-                    <div class="value-card">
-                        <div class="value-icon">
-                            <i class="fas fa-globe-africa"></i>
-                        </div>
-                        <h3>African Excellence</h3>
-                        <p>We champion homegrown solutions that address Africa's unique challenges while meeting global standards.</p>
-                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-center">Security</h3>
+                    <p class="text-gray-600 text-center">We prioritize the protection of our clients' assets.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <h2 class="animate-on-scroll">Ready to Partner With Us?</h2>
-            <p class="animate-on-scroll">Discover how CyberAce Consulting can transform your business with innovative ICT solutions and strategic guidance.</p>
-            <div class="animate-on-scroll">
-                <a href="contact.html" class="btn btn-primary me-3 me-lg-3 mb-3 mb-lg-0"><i class="fas fa-paper-plane me-2"></i>Get in Touch</a>
-                <a href="services.html" class="btn btn-outline-light"><i class="fas fa-list me-2"></i>Our Services</a>
-            </div>
+    <section class="py-20 bg-orange-500 text-white">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Want to Learn More?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Discover how our services can benefit your business.</p>
+            <a href="contact.html" class="inline-block bg-white hover:bg-gray-100 text-orange-500 font-bold py-3 px-8 rounded-full transition duration-300">Contact Us</a>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <div class="container footer-content">
-            <div class="row">
-                <div class="col-lg-4 mb-5">
-                    <h3 class="footer-title">CyberAce Consulting</h3>
-                    <p>Empowering businesses through innovative ICT solutions and strategic consultancy services across Africa.</p>
-                    <div class="social-links mt-4">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CyberAce</h3>
+                    <p class="text-gray-400">Empowering the digital economy through innovation, security, and smart technology.</p>
                 </div>
-                
-                <div class="col-lg-2 col-md-4 mb-5">
-                    <h3 class="footer-title">Quick Links</h3>
-                    <div class="footer-links">
-                        <a href="index.html">Home</a>
-                        <a href="about.html">About Us</a>
-                        <a href="services.html">Services</a>
-                        <a href="industries.html">Industries</a>
-                        <a href="contact.html">Contact</a>
-                    </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
                 </div>
-                
-                <div class="col-lg-3 col-md-4 mb-5">
-                    <h3 class="footer-title">Our Services</h3>
-                    <div class="footer-links">
-                        <a href="services.html">Network Design</a>
-                        <a href="services.html">Software Development</a>
-                        <a href="services.html">Cybersecurity Advisory</a>
-                        <a href="services.html">Data Analysis</a>
-                        <a href="services.html">Business Proposals</a>
-                    </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">ICT Solutions</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Consulting</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Business Analysis</a></li>
+                    </ul>
                 </div>
-                
-                <div class="col-lg-3 col-md-4 mb-5">
-                    <h3 class="footer-title">Legal</h3>
-                    <div class="footer-links">
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
-                        <a href="#">CAC Registration</a>
-                    </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <address class="text-gray-400 not-italic">
+                        5, Lumen Court Estate<br>
+                        RI Uzoma Street, Wuye<br>
+                        FCT Abuja<br>
+                        <br>
+                        Email: info@cyberaceconsulting.net<br>
+                        Phone: (234) 9054521333
+                    </address>
                 </div>
             </div>
-        </div>
-        
-        <div class="copyright">
-            <div class="container">
-                <p class="mb-0">© 2023 CyberAce Consulting Limited. All Rights Reserved. | CAC Registration: RC [Your CAC Number]</p>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 CyberAce Consulting Limited. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        // Animation on scroll functionality
-        document.addEventListener('DOMContentLoaded', function() {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, {
-                threshold: 0.1
-            });
-            
-            document.querySelectorAll('.animate-on-scroll').forEach(el => {
-                observer.observe(el);
-            });
-            
-            // Navbar background change on scroll
-            window.addEventListener('scroll', function() {
-                const navbar = document.querySelector('.navbar');
-                if (window.scrollY > 50) {
-                    navbar.classList.add('scrolled');
-                } else {
-                    navbar.classList.remove('scrolled');
-                }
-            });
-            
-            // Smooth scrolling for navigation links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        window.scrollTo({
-                            top: target.offsetTop - 80,
-                            behavior: 'smooth'
-                        });
-                    }
-                });
-            });
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
         });
+        feather.replace();
     </script>
 </body>
 </html>

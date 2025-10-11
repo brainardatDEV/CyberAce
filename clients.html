@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberAce Consulting | Our Clients</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .client-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://static.photos/office/1200x630/10');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #f97316;
+            transition: width .3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .client-card {
+            transition: all 0.3s ease;
+        }
+        .client-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+
+        #imm{
+            height: 75px;
+            
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="index.html"> <img id="imm" src="new logo.jpg" alt="CyberAce Logo"></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">About Us</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Services</a>
+                    <a href="industries.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Industries</a>
+                    <a href="clients.html" class="nav-link text-orange-500 font-medium">Our Clients</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="client-hero text-white py-32 px-4">
+        <div class="container mx-auto text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Our Esteemed Clients</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">We take pride in partnering with leading organizations across various sectors</p>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kaduna State Government -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up">
+                    <div class="flex justify-center mb-6">
+                        <img src="images.jpg" alt="Kaduna State Government" class="h-32 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Kaduna State Government</h3>
+                    <p class="text-gray-600 text-center">Providing ICT infrastructure and digital transformation solutions for efficient governance.</p>
+                </div>
+
+                <!-- Benue State Government -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-center mb-6">
+                        <img src="download.png" alt="Benue State Government" class="h-32 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Benue State Government</h3>
+                    <p class="text-gray-600 text-center">Implementing agricultural technology solutions to enhance food production and distribution.</p>
+                </div>
+
+                <!-- Central Bank of Nigeria -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-center mb-6">
+                        <img src="1.png" alt="Central Bank of Nigeria" class="h-32 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Central Bank of Nigeria</h3>
+                    <p class="text-gray-600 text-center">Cybersecurity and financial technology solutions for Nigeria's apex bank.</p>
+                </div>
+
+                <!-- Belema Fintech -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up">
+                    <div class="flex justify-center mb-6">
+                        <img src="2.jpg" alt="Belema Fintech" class="h-32 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Belema Fintech Company</h3>
+                    <p class="text-gray-600 text-center">Developing innovative financial technology solutions and platforms.</p>
+                </div>
+
+                <!-- IG Microfinance Bank -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-center mb-6">
+                        <img src="https://igmfb.com/wp-content/uploads/2022/09/logo.png" alt="IG Microfinance Bank" class="h-32 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">IG Microfinance Bank</h3>
+                    <p class="text-gray-600 text-center">Banking technology solutions and digital transformation services.</p>
+                </div>
+
+                <!-- More Clients Coming Soon -->
+                <div class="bg-white p-8 rounded-lg shadow-md client-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-center mb-6">
+                        <i data-feather="plus-circle" class="w-32 h-32 text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">And Many More</h3>
+                    <p class="text-gray-600 text-center">We're constantly expanding our portfolio of satisfied clients across various industries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-orange-500 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Become Our Next Success Story</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Partner with us for innovative solutions tailored to your business needs.</p>
+            <a href="contact.html" class="inline-block bg-white hover:bg-gray-100 text-orange-500 font-bold py-3 px-8 rounded-full transition duration-300">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CyberAce</h3>
+                    <p class="text-gray-400">Empowering the digital economy through innovation, security, and smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">ICT Solutions</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Consulting</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Business Analysis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <address class="text-gray-400 not-italic">
+                        5, Lumen Court Estate<br>
+                        RI Uzoma Street, Wuye<br>
+                        FCT Abuja<br>
+                        <br>
+                        Email: info@cyberaceconsulting.net<br>
+                        Phone: (234) 9054521333
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 CyberAce Consulting Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

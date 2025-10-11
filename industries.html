@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberAce Consulting | Industries</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .industries-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #f97316;
+            transition: width .3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .industry-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .industry-icon {
+            transition: all 0.3s ease;
+        }
+        .industry-card:hover .industry-icon {
+            transform: scale(1.1);
+        }
+        #imm{
+            height: 75px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                      <a href="index.html"> <img id="imm" src="new logo.jpg" alt=""></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">About Us</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Services</a>
+                    <a href="industries.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Industries</a>
+                    <a href="clients.html" class="nav-link text-orange-500 font-medium">Our Clients</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-orange-500 font-medium">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="industries-hero text-white py-32 px-4">
+        <div class="container mx-auto text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Industries We Serve</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Tailored solutions for diverse industry needs</p>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Industry Expertise</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="dollar-sign" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Financial Services</h3>
+                    <p class="text-gray-600 text-center">
+                        Secure banking solutions, fintech innovations, and regulatory compliance for financial institutions.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="home" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Public Sector</h3>
+                    <p class="text-gray-600 text-center">
+                        Digital transformation for government agencies, secure data management, and citizen services.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="smartphone" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Telecommunications</h3>
+                    <p class="text-gray-600 text-center">
+                        Network optimization, IoT solutions, and infrastructure development for telecom providers.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="book" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Education</h3>
+                    <p class="text-gray-600 text-center">
+                        E-learning platforms, campus networking, and digital transformation for educational institutions.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="zap" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Startups & SMEs</h3>
+                    <p class="text-gray-600 text-center">
+                        Cost-effective tech solutions, business automation, and growth strategies for emerging businesses.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="heart" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Health & Medical</h3>
+                    <p class="text-gray-600 text-center">
+                        Healthcare IT systems, telemedicine solutions, and patient data security for medical facilities.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="shopping-cart" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">eCommerce & Retail</h3>
+                    <p class="text-gray-600 text-center">
+                        Online store development, inventory management, and customer analytics for retailers.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg industry-card transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto industry-icon">
+                        <i data-feather="truck" class="text-orange-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Logistics & Transport</h3>
+                    <p class="text-gray-600 text-center">
+                        Fleet management systems, route optimization, and supply chain automation solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Solutions Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Customized Industry Solutions</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <p class="text-gray-600 mb-8 text-lg text-center">
+                    We understand that each industry has unique challenges and requirements. Our team works closely with clients to develop tailored solutions that address specific pain points while aligning with industry standards and regulations.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-white p-8 rounded-lg shadow-md" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Regulatory Compliance</h3>
+                    <p class="text-gray-600 mb-4">
+                        We ensure all solutions comply with industry-specific regulations such as GDPR for data protection, PCI DSS for financial transactions, HIPAA for healthcare, and other relevant standards.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Industry Best Practices</h3>
+                    <p class="text-gray-600 mb-4">
+                        Our solutions incorporate proven methodologies and technologies that have been successfully implemented across your industry, reducing risk and ensuring optimal performance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-orange-500 text-white">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Don't See Your Industry?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Our adaptable solutions can be customized for any sector. Contact us to discuss your specific needs.</p>
+            <a href="contact.html" class="inline-block bg-white hover:bg-gray-100 text-orange-500 font-bold py-3 px-8 rounded-full transition duration-300">Contact Our Team</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CyberAce</h3>
+                    <p class="text-gray-400">Empowering the digital economy through innovation, security, and smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">ICT Solutions</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Consulting</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Business Analysis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <address class="text-gray-400 not-italic">
+                        5, Lumen Court Estate<br>
+                        RI Uzoma Street, Wuye<br>
+                        FCT Abuja<br>
+                        <br>
+                        Email: info@cyberaceconsulting.net<br>
+                        Phone: (234) 9054521333
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 CyberAce Consulting Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
